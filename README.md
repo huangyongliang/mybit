@@ -1,6 +1,6 @@
 # MyBit
 
-MyBit 是用 Rust 开发的中文 BitTorrent 下载管理器。构建 Windows x64 发布版后，双击 `target\release\mybit.exe` 启动。
+MyBit 是用 Rust 开发的中文 BitTorrent 下载管理器。双击下载的 exe 即可启动。[下载 Windows x64 版](https://github.com/huangyongliang/mybit/releases/latest/download/MyBit-windows-x64.exe)
 
 ## 使用
 
@@ -33,3 +33,7 @@ cargo test --release --locked
 ```
 
 端到端测试使用本机 Tracker 和做种节点，覆盖种子预览、磁链元数据获取、真实分片传输、选择性下载、重启续传和任务移除。测试文件由程序生成。
+
+## 开源许可
+
+MyBit 源码采用 MIT 许可证。[许可证全文](LICENSE)

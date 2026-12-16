@@ -3,6 +3,7 @@ name = "mybit"
 version = "0.1.0"
 edition = "2024"
 description = "A native BitTorrent download manager"
+license = "MIT"
 
 [dependencies]
 anyhow = "1"
