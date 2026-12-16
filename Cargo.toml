@@ -1,0 +1,25 @@
+[package]
+name = "mybit"
+version = "0.1.0"
+edition = "2024"
+description = "A native BitTorrent download manager"
+
+[dependencies]
+anyhow = "1"
+bytes = "1"
+dirs = "6"
+eframe = { version = "0.33.3", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+egui_extras = { version = "0.33.3", default-features = false }
+librqbit = { version = "9.1.0", default-features = false }
+# Select the platform TLS and SHA-1 backends for librqbit's trackers and piece checks.
+librqbit-core = "9.1.0"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls"] }
+rfd = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "rt-multi-thread", "sync", "time"] }
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
